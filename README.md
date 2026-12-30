@@ -23,4 +23,4 @@ To check types, run `npx astro check`. It offers to install what it needs.
 
 ## Deploy
 
-Cloudflare Pages builds the site from GitHub: build command `npm run build`, output directory `dist`. It reads the Node version from `.nvmrc`.
+Cloudflare Workers builds and deploys the site from GitHub on every push to `main`. Build command: `npm run build`. Deploy command: `npx wrangler deploy`. The settings are in `wrangler.jsonc`, which serves `dist/` as static files with no Worker code. The Node version comes from `.nvmrc`.
